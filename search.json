@@ -1,5 +1,56 @@
 [
   {
+    "title": "Session 12",
+    "aliases": [],
+    "category": "Other",
+    "url": "/other/session-12/",
+    "links": [
+      "Kalvyste",
+      "Str\u00fcdse",
+      "Willy Lastname",
+      "Ring of Mind Reading",
+      "Cytillesh",
+      "Aikos?",
+      "Session 13"
+    ]
+  },
+  {
+    "title": "Session 8",
+    "aliases": [],
+    "category": "Other",
+    "url": "/other/session-8/",
+    "links": [
+      "Unseeing Eye",
+      "Shasenaya",
+      "Forgemaster Egil|Egil",
+      "Willy Lastname",
+      "Khera Olgard",
+      "Taika",
+      "Str\u00fcdse",
+      "Auron",
+      "Session 5|session 5",
+      "Session 7",
+      "Session 9"
+    ]
+  },
+  {
+    "title": "Session 9",
+    "aliases": [],
+    "category": "Other",
+    "url": "/other/session-9/",
+    "links": [
+      "Thieves' Guild",
+      "Miracles and Mistakes"
+    ]
+  },
+  {
+    "title": "Str\u00fcdse",
+    "aliases": [],
+    "category": "Other",
+    "url": "/other/str-dse/",
+    "links": []
+  },
+  {
     "title": "Highrise",
     "aliases": [],
     "category": "Locations",
@@ -295,10 +346,10 @@
     ]
   },
   {
-    "title": "Khela Olgard",
+    "title": "Khera Olgard",
     "aliases": [],
     "category": "People",
-    "url": "/people/khela-olgard/",
+    "url": "/people/khera-olgard/",
     "links": []
   },
   {
@@ -427,10 +478,10 @@
       "Veiled Hand Guild",
       "Coin with Three Holes",
       "Crystal of Mesmerization",
-      "Str\u00fctze",
+      "Str\u00fcdse",
       "Vuvzi",
       "Cedar",
-      "Khela Olgard",
+      "Khera Olgard",
       "Session 4",
       "Session 6"
     ]
@@ -442,7 +493,7 @@
     "url": "/session-notes/session-6/",
     "links": [
       "Gold Powder",
-      "Str\u00fctze",
+      "Str\u00fcdse",
       "Cytillesh"
     ]
   },
@@ -456,7 +507,7 @@
       "Shasenaya",
       "Cytillesh",
       "Ivred",
-      "Khela Olgard",
+      "Khera Olgard",
       "Cytillesh",
       "Willy"
     ]
