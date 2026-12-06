@@ -1,53 +1,9 @@
 [
   {
-    "title": "Session 12",
+    "title": "Session 13",
     "aliases": [],
     "category": "Other",
-    "url": "/other/session-12/",
-    "links": [
-      "Kalvyste",
-      "Str\u00fcdse",
-      "Willy Lastname",
-      "Ring of Mind Reading",
-      "Cytillesh",
-      "Aikos?",
-      "Session 13"
-    ]
-  },
-  {
-    "title": "Session 8",
-    "aliases": [],
-    "category": "Other",
-    "url": "/other/session-8/",
-    "links": [
-      "Unseeing Eye",
-      "Shasenaya",
-      "Forgemaster Egil|Egil",
-      "Willy Lastname",
-      "Khera Olgard",
-      "Taika",
-      "Str\u00fcdse",
-      "Auron",
-      "Session 5|session 5",
-      "Session 7",
-      "Session 9"
-    ]
-  },
-  {
-    "title": "Session 9",
-    "aliases": [],
-    "category": "Other",
-    "url": "/other/session-9/",
-    "links": [
-      "Thieves' Guild",
-      "Miracles and Mistakes"
-    ]
-  },
-  {
-    "title": "Str\u00fcdse",
-    "aliases": [],
-    "category": "Other",
-    "url": "/other/str-dse/",
+    "url": "/other/session-13/",
     "links": []
   },
   {
@@ -93,6 +49,13 @@
     "links": [
       "Uostas"
     ]
+  },
+  {
+    "title": "Str\u00fcdse",
+    "aliases": [],
+    "category": "Locations",
+    "url": "/locations/str-dse/",
+    "links": []
   },
   {
     "title": "Uostas Forest",
@@ -410,6 +373,21 @@
     ]
   },
   {
+    "title": "Session 12",
+    "aliases": [],
+    "category": "Session Notes",
+    "url": "/session-notes/session-12/",
+    "links": [
+      "Kalvyste",
+      "Str\u00fcdse",
+      "Willy Lastname",
+      "Ring of Mind Reading",
+      "Cytillesh",
+      "Aikos?",
+      "Session 13"
+    ]
+  },
+  {
     "title": "Session 2",
     "aliases": [],
     "category": "Session Notes",
@@ -510,6 +488,35 @@
       "Khera Olgard",
       "Cytillesh",
       "Willy"
+    ]
+  },
+  {
+    "title": "Session 8",
+    "aliases": [],
+    "category": "Session Notes",
+    "url": "/session-notes/session-8/",
+    "links": [
+      "Unseeing Eye",
+      "Shasenaya",
+      "Forgemaster Egil|Egil",
+      "Willy Lastname",
+      "Khera Olgard",
+      "Taika",
+      "Str\u00fcdse",
+      "Auron",
+      "Session 5|session 5",
+      "Session 7",
+      "Session 9"
+    ]
+  },
+  {
+    "title": "Session 9",
+    "aliases": [],
+    "category": "Session Notes",
+    "url": "/session-notes/session-9/",
+    "links": [
+      "Thieves' Guild",
+      "Miracles and Mistakes"
     ]
   }
 ]

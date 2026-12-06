@@ -1,9 +1,9 @@
 ---
 layout: wiki
 title: "Session 9"
-category: "Other"
-source: "Session 9.md"
-permalink: "/other/session-9/"
+category: "Session Notes"
+source: "Session Notes/Session 9.md"
+permalink: "/session-notes/session-9/"
 generated: true
 ---
 

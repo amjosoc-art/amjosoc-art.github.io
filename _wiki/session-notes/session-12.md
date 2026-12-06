@@ -1,13 +1,13 @@
 ---
 layout: wiki
 title: "Session 12"
-category: "Other"
-source: "Session 12.md"
-permalink: "/other/session-12/"
+category: "Session Notes"
+source: "Session Notes/Session 12.md"
+permalink: "/session-notes/session-12/"
 generated: true
 ---
 
-- We are discussing the cracks in the barrier and discover that we've all had similar dreams taking place around <span class="wiki-unresolved" title="No page exists for this reference">Kalvyste</span>. But for now we decide to continue to <a class="wiki-link" href="/other/str-dse/">Strüdse</a> and then investigate further.  
+- We are discussing the cracks in the barrier and discover that we've all had similar dreams taking place around <span class="wiki-unresolved" title="No page exists for this reference">Kalvyste</span>. But for now we decide to continue to <a class="wiki-link" href="/locations/str-dse/">Strüdse</a> and then investigate further.  
 - As it is evening, we decide to ask <span class="wiki-unresolved" title="No page exists for this reference">Willy Lastname</span> to crash at his place. He tells us that years ago, Kyra performed some ritual that made everyone's memories weird and some people lost their minds. She then stayed in power by leveraging a cure over the village.  
 - Aksel uses the <span class="wiki-unresolved" title="No page exists for this reference">Ring of Mind Reading</span> on Willy. Afterwards, he and Soren investigate the ring, finding out that there is more to it than simple mind reading, but not more.  
 - We rest and go into town the next morning. Khera's house is small and seems to be deliberately designed to be unassuming, but she has high quality materials and items inside, including a magitech stove. Under a carpet we find a trapdoor.  
@@ -22,4 +22,4 @@ generated: true
 - As we leave the village and make camp, we all hear the voice of the Ring of Mind Reading, calling themselves <span class="wiki-unresolved" title="No page exists for this reference">Aikos?</span>. They thank us for the help of getting them away from Khera.  
 	- He was a relatively high ranking person in a warmongering country who defied the king and was sealed away as punishment and now is only able to communicate like this. We agree to free them from their prison (which is outside of the barrier?)  
   
-Next Session: <span class="wiki-unresolved" title="No page exists for this reference">Session 13</span>
+Next Session: <a class="wiki-link" href="/other/session-13/">Session 13</a>

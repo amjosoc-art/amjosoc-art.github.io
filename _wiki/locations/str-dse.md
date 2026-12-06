@@ -1,9 +1,9 @@
 ---
 layout: wiki
 title: "Strüdse"
-category: "Other"
-source: "Strüdse.md"
-permalink: "/other/str-dse/"
+category: "Locations"
+source: "Locations/Strüdse.md"
+permalink: "/locations/str-dse/"
 generated: true
 ---
 
